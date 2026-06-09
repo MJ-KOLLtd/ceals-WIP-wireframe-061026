@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notifications — My Access — C&E ALS</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .notification-item { border-bottom: 1px solid var(--line); padding: 16px 0; }
+  .notification-unread { background: var(--green-soft); margin: 0 -16px; padding: 16px; border-radius: 12px; }
+  .notification-date { font-size: 11px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="utility-bar">...</div>
+<nav class="site-nav"><!-- same --></nav>
+
+<div style="max-width: 800px; margin: 40px auto; padding: 24px;">
+  <div class="breadcrumb"><a href="dashboard.html">Dashboard</a><span class="breadcrumb-sep">›</span><span style="color:var(--green)">Notifications</span></div>
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+    <h1>Announcements & Alerts</h1>
+    <button class="btn-pill btn-pill-white" style="padding: 6px 16px;" onclick="alert('Mark all as read (mock)')">Mark all as read</button>
+  </div>
+  
+  <div class="card" style="margin-top: 20px;">
+    <div class="notification-item notification-unread">
+      <div><strong>⚠️ Payment Reminder</strong> <span class="notification-date">May 20, 2026</span></div>
+      <div>Your invoice #INV-2026-0421 (₱450,000) is due on June 15, 2026. Please settle before the due date to avoid service interruption.</div>
+      <div style="margin-top: 8px;"><a href="invoice.html?id=INV-2026-0421">View Invoice →</a></div>
+    </div>
+    <div class="notification-item notification-unread">
+      <div><strong>📅 Upcoming Event: Canvas LMS Training</strong> <span class="notification-date">May 18, 2026</span></div>
+      <div>You are registered for the Canvas LMS Advanced Training on May 28. The Zoom link will be sent 24 hours before.</div>
+    </div>
+    <div class="notification-item">
+      <div><strong>✅ Subscription Renewed</strong> <span class="notification-date">May 5, 2026</span></div>
+      <div>Your MATATAG Textbooks subscription has been renewed successfully. Receipt attached.</div>
+    </div>
+    <div class="notification-item">
+      <div><strong>📢 New Feature: CyberPro AI Updates</strong> <span class="notification-date">Apr 28, 2026</span></div>
+      <div>New phishing simulation templates and student progress reports are now available.</div>
+    </div>
+  </div>
+  
+  <a href="dashboard.html" class="btn-pill btn-pill-white" style="margin-top: 24px;">← Back</a>
+</div>
+<footer class="site-footer"><!-- same --></footer>
+</body>
+</html>

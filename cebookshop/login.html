@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — Individual Reader — C&E Bookshop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .login-container {
+    max-width: 480px;
+    margin: 60px auto;
+    padding: 24px;
+  }
+  .login-card {
+    background: #fff;
+    border-radius: var(--radius-lg);
+    padding: 40px 36px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    border: 1px solid var(--line);
+  }
+  .demo-hint {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 8px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="utility-bar"><span>Trusted by 1,200+ Philippine Institutions</span><span>MATATAG-aligned partner</span></div>
+
+<!-- Navigation (same as main site) -->
+<nav class="site-nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></a>
+  <div class="nav-items">
+    <div class="nav-item"><a href="../cepublishing/index.html" class="nav-link">Books &amp; References<span class="nav-chevron"></span></a><div class="dropdown"><a href="../cepublishing/index.html">C&amp;E Publishing</a><a href="index.html">C&amp;E Bookshop</a></div></div>
+    <div class="nav-item"><a href="../ce-logic/index.html" class="nav-link">Ed Tech Solutions<span class="nav-chevron"></span></a><div class="dropdown"><a href="../ce-logic/index.html">CE-Logic</a><a href="../ce-logic-digitalshop/index.html">Digital Shop</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Our Ecosystem<span class="nav-chevron"></span></a><div class="dropdown"><a href="../ecosystem/index.html">What is C&amp;E ALS Ecosystem</a><a href="../myaccess-login/index.html">Customer Success Program</a><a href="../contact-us/index.html">Request Consultancy</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Resources<span class="nav-chevron"></span></a><div class="dropdown"><a href="../insights/index.html">Insights</a><a href="../case-studies/index.html">Case Studies</a><a href="../whitepaper/index.html">Whitepaper</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">About Us<span class="nav-chevron"></span></a><div class="dropdown"><a href="../companies/index.html">C&amp;E Group of Companies</a><a href="../our-history/index.html">Our History</a><a href="../companies/index.html#visionaries">Our Visionaries</a></div></div>
+    <div class="nav-item"><a href="../myaccess-login/index.html" class="nav-link">My Access</a></div>
+    <!-- "C&E ALS Shop" dropdown kept (same as main page) -->
+    <div class="nav-item"><a href="#" class="nav-link">C&amp;E ALS Shop<span class="nav-chevron"></span></a><div class="dropdown"><a href="index.html">Shop Print Books</a><a href="../ce-logic-digitalshop/index.html">Shop Ed Tech Solutions</a></div></div>
+    <div class="nav-item login-dropdown-item"><a href="#" class="nav-link login-link">Login <span class="nav-chevron"></span></a><div class="dropdown"><a href="../myaccess-login/index.html">🔐 Login as Institution</a><a href="login.html">👤 Login as Individual</a><div class="sep"></div><a href="../contact-us/index.html">❓ Need help logging in?</a></div></div>
+  </div>
+</nav>
+
+<div class="login-container">
+  <div class="login-card">
+    <div style="text-align:center; margin-bottom: 24px;">
+      <img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 48px; margin:0 auto 8px;">
+      <div style="font-family:'Playfair Display',serif; font-style:italic; font-size:16px; color:var(--green);">C&E Bookshop</div>
+      <p style="font-size:13px; color:var(--muted); margin-top:6px;">Individual reader account</p>
+    </div>
+    <h2 style="font-size:22px; font-weight:700; margin-bottom:8px;">Welcome back</h2>
+    <p style="color:var(--muted); margin-bottom:24px;">Sign in to access your e‑books, orders, and digital library.</p>
+    <form id="loginForm">
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <input type="email" class="form-input" placeholder="maria@email.com" required value="maria.delacruz@email.com">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-input" placeholder="••••••••" required value="demo123">
+        <div class="demo-hint">Hint: any password works (demo: demo123)</div>
+      </div>
+      <button type="submit" class="btn-pill btn-pill-green" style="width:100%; justify-content:center;">Sign In</button>
+    </form>
+    <div style="margin-top: 20px; text-align:center;">
+      <a href="../contact-us/index.html" style="font-size:12px;">Create an account</a> &nbsp;|&nbsp;
+      <a href="#" style="font-size:12px;">Forgot password?</a>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer"><!-- same as main --></footer>
+
+<script>
+  document.getElementById('loginForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    sessionStorage.setItem('ceals_individual_logged_in', 'true');
+    sessionStorage.setItem('ceals_user_email', document.querySelector('input[type="email"]').value);
+    window.location.href = 'account.html';
+  });
+</script>
+</body>
+</html>

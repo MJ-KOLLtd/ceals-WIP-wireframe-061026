@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redirecting to C&E Bookshop — C&E ALS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .bridge-container {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .bridge-card {
+    max-width: 500px;
+    background: #fff;
+    border-radius: var(--radius-lg);
+    padding: 48px 32px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    border: 1px solid var(--line);
+  }
+  .spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid var(--green-soft);
+    border-top-color: var(--green);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin: 24px auto;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+<script>
+  // Auto-redirect after 2 seconds
+  setTimeout(function() {
+    window.location.href = "https://cebookshop.com";
+  }, 2000);
+</script>
+</head>
+<body>
+<div class="utility-bar">
+  <span>Trusted by 1,200+ Philippine Institutions</span>
+  <span>MATATAG-aligned partner</span>
+</div>
+
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo">
+    <img src="assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;">
+  </a>
+  <div class="nav-items">
+    <!-- Same nav as other pages, but no "Login" dropdown here because this page is the bridge -->
+    <div class="nav-item"><a href="cepublishing/index.html" class="nav-link">Books &amp; References<span class="nav-chevron"></span></a><div class="dropdown"><a href="cepublishing/index.html">C&amp;E Publishing</a><a href="https://cebookshop.com" target="_blank">C&amp;E Bookshop</a></div></div>
+    <div class="nav-item"><a href="ce-logic/index.html" class="nav-link">Ed Tech Solutions<span class="nav-chevron"></span></a><div class="dropdown"><a href="ce-logic/index.html">CE-Logic</a><a href="ce-logic-digitalshop/index.html">Digital Shop</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Our Ecosystem<span class="nav-chevron"></span></a><div class="dropdown"><a href="ecosystem/index.html">What is C&amp;E ALS Ecosystem</a><a href="customer-success-program/index.html">Customer Success Program</a><a href="contact-us/index.html">Request Consultancy</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Resources<span class="nav-chevron"></span></a><div class="dropdown"><a href="insights/index.html">Insights</a><a href="case-studies/index.html">Case Studies</a><a href="whitepaper/index.html">Whitepaper</a><a href="#">Podcast</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">About Us<span class="nav-chevron"></span></a><div class="dropdown"><a href="companies/index.html">C&amp;E Group of Companies</a><a href="our-history/index.html">Our History</a><a href="companies/index.html#visionaries">Our Visionaries</a></div></div>
+    <div class="nav-item"><a href="myaccess-login/index.html" class="nav-link">My Access</a></div>
+    <!-- No Login dropdown here either -->
+  </div>
+</nav>
+
+<div class="bridge-container">
+  <div class="bridge-card">
+    <div style="font-size: 48px; margin-bottom: 16px;">📚</div>
+    <h1 style="font-family:'Playfair Display',serif; font-size: 28px;">Taking you to C&E Bookshop</h1>
+    <p style="color: var(--muted); margin: 16px 0;">You will be redirected to our official online store in a moment.</p>
+    <div class="spinner"></div>
+    <p style="font-size: 13px; margin-top: 24px;">If you are not redirected automatically, <a href="https://cebookshop.com" style="color: var(--green); font-weight: 600;">click here</a>.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <!-- same footer as your other pages -->
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></div><div class="footer-tag">Adapting Today, <em>Shaping Tomorrow.</em></div><p class="footer-address">End-to-end educational partnership for Philippine institutions and learners.<br>839 South Triangle, Quezon City.<br>www.ceals.ph</p></div>
+    <div class="footer-col"><h6>SOLUTIONS</h6><ul><li><a href="ce-logic/index.html">CE-Logic</a></li><li><a href="cepublishing/index.html">C&amp;E Publishing</a></li><li><a href="ce-logic/index.html#kite">KITE Academy</a></li></ul></div>
+    <div class="footer-col"><h6>SHOP</h6><ul><li><a href="https://cebookshop.com" target="_blank">cebookshop.com</a></li><li><a href="ce-logic-digitalshop/index.html">Digital Shop</a></li><li><a href="https://www.lazada.com.ph/shop/ce-bookshop">Lazada Store</a></li><li><a href="https://shopee.ph/cebookshop">Shopee Store</a></li></ul></div>
+    <div class="footer-col"><h6>PROGRAMS</h6><ul><li><a href="contact-us/index.html">AAP</a></li><li><a href="contact-us/index.html">Consultation</a></li><li><a href="contact-us/index.html">System Assessment</a></li><li><a href="contact-us/index.html">Schedule Meeting</a></li></ul></div>
+    <div class="footer-col"><h6>COMPANY</h6><ul><li><a href="companies/index.html">About</a></li><li><a href="our-history/index.html">Our History</a></li><li><a href="companies/index.html#visionaries">Our Visionaries</a></li><li><a href="contact-us/index.html">Contact</a></li><li><a href="myaccess-login/index.html">Log In</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 C&amp;E Adaptive Learning Solutions. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Cookies</a></div></div>
+</footer>
+</body>
+</html>

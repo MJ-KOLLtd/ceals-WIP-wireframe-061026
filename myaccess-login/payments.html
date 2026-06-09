@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payments — My Access — C&E ALS</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .payments-container { max-width: 1200px; margin: 0 auto; padding: 40px 48px; }
+  .payment-table { width: 100%; border-collapse: collapse; }
+  .payment-table th, .payment-table td { padding: 12px; border-bottom: 1px solid var(--line); text-align: left; }
+  .payment-reminder { background: #fff8e1; border-left: 3px solid #ffa000; padding: 12px 16px; border-radius: 8px; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="utility-bar">...</div>
+<nav class="site-nav"><!-- same --></nav>
+<div class="payments-container">
+  <div class="breadcrumb"><a href="dashboard.html">Dashboard</a><span class="breadcrumb-sep">›</span><span style="color:var(--green)">Payments</span></div>
+  <h1>Payment History & Reminders</h1>
+  
+  <div class="payment-reminder">
+    <strong>⚠️ Upcoming Payment</strong><br>
+    Invoice #INV-2026-0421: ₱450,000 due June 15, 2026 (Canvas LMS annual renewal)
+  </div>
+  
+  <table class="payment-table">
+    <thead><tr><th>Invoice #</th><th>Description</th><th>Amount</th><th>Due Date</th><th>Status</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr><td>INV-2026-0421</td><td>Canvas LMS Annual Renewal</td><td>₱450,000</td><td>Jun 15, 2026</td><td><span class="status-badge status-pending">Pending</span></td><td><a href="invoice.html?id=INV-2026-0421">Pay Now</a></td></tr>
+      <tr><td>INV-2026-0455</td><td>CyberPro AI Q3 2026</td><td>₱187,500</td><td>Jul 1, 2026</td><td><span class="status-badge status-pending">Pending</span></td><td><a href="invoice.html?id=INV-2026-0455">View</a></td></tr>
+      <tr><td>INV-2026-0312</td><td>MATATAG Textbooks (2nd batch)</td><td>₱95,000</td><td>May 5, 2026</td><td><span class="status-badge status-active">Paid</span></td><td>Receipt</td></tr>
+      <tr><td>INV-2025-1201</td><td>Canvas LMS Annual (2025)</td><td>₱450,000</td><td>Dec 5, 2025</td><td><span class="status-badge status-active">Paid</span></td><td>Receipt</td></tr>
+    </tbody>
+  </table>
+  <div style="margin-top: 24px;"><a href="dashboard.html" class="btn-pill btn-pill-white">← Back to Dashboard</a></div>
+</div>
+<footer class="site-footer"><!-- same --></footer>
+</body>
+</html>

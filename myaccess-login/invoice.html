@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice — My Access — C&E ALS</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .invoice-container { max-width: 800px; margin: 40px auto; padding: 40px; background: white; border: 1px solid var(--line); border-radius: var(--radius-lg); }
+  .invoice-header { display: flex; justify-content: space-between; margin-bottom: 30px; }
+  @media print { .utility-bar, .site-nav, footer, .btn-pill { display: none; } }
+  .price-sensitive { transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="utility-bar">...</div>
+<nav class="site-nav"><!-- same as before --></nav>
+
+<div class="invoice-container">
+  <div class="invoice-header">
+    <div><h2>C&amp;E ALS</h2><p>839 South Triangle, Quezon City</p></div>
+    <div><h3>INVOICE</h3><p>#INV-2026-0421</p><p>Date: May 15, 2026</p></div>
+  </div>
+  <div><strong>Bill To:</strong> Mapúa University, 655 Muralla St, Intramuros, Manila</div>
+  <table style="width:100%; margin: 30px 0; border-collapse: collapse;">
+    <thead><tr><th>Item</th><th>Qty</th><th class="price-sensitive">Unit Price</th><th class="price-sensitive">Total</th></tr></thead>
+    <tbody><tr><td>Canvas LMS Enterprise (500 users) – Annual Subscription</td><td>1</td><td class="price-sensitive">₱450,000</td><td class="price-sensitive">₱450,000</td></tr></tbody>
+  </table>
+  <div class="price-sensitive" style="text-align: right;"><strong>Total Due: ₱450,000</strong><br>Due Date: June 15, 2026</div>
+  <div style="margin-top: 30px; display: flex; gap: 12px;">
+    <button class="btn-pill btn-pill-green price-sensitive" onclick="window.print()">Print Invoice</button>
+    <a href="payments.html" class="btn-pill btn-pill-white">Back to Payments</a>
+  </div>
+</div>
+
+<footer class="site-footer"><!-- same --></footer>
+
+<script>
+  function applyPriceVisibility() {
+    const role = sessionStorage.getItem('ceals_user_role') || 'admin';
+    const canSee = (role === 'finance' || role === 'admin-billing');
+    if (!canSee) {
+      document.querySelectorAll('.price-sensitive').forEach(el => {
+        if (el.tagName === 'TD' || el.tagName === 'TH') el.textContent = '—';
+        else if (el.classList.contains('btn-pill')) el.style.display = 'none';
+        else if (el.style.textAlign === 'right') el.innerHTML = '<strong>Total Due: Contact finance</strong><br>Due Date: June 15, 2026';
+      });
+    }
+  }
+  document.addEventListener('DOMContentLoaded', applyPriceVisibility);
+</script>
+</body>
+</html>

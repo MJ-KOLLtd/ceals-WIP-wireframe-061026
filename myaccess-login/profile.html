@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Institution Profile — My Access — C&E ALS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .profile-container { max-width: 800px; margin: 0 auto; padding: 40px 48px; }
+  .avatar-placeholder { width: 100px; height: 100px; background: var(--green-soft); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 48px; margin-bottom: 20px; }
+  @media (max-width: 768px) { .profile-container { padding: 24px; } }
+  /* Navigation styles same as dashboard */
+</style>
+</head>
+<body>
+<div class="utility-bar">...</div>
+<nav class="site-nav"><!-- same --></nav>
+
+<div class="profile-container">
+  <div class="breadcrumb"><a href="dashboard.html">Dashboard</a><span class="breadcrumb-sep">›</span><span style="color:var(--green)">Institution Profile</span></div>
+  
+  <div class="card" style="text-align: center;">
+    <div class="avatar-placeholder" style="margin: 0 auto 20px;">🏛️</div>
+    <h2>Mapúa University</h2>
+    <p class="text-muted">Admin: Dr. Maria Santos | msantos@mapua.edu.ph</p>
+  </div>
+
+  <form class="card" style="margin-top: 24px;">
+    <h3>Institution Details</h3>
+    <div class="form-group"><label class="form-label">Institution Name</label><input class="form-input" value="Mapúa University"></div>
+    <div class="form-group"><label class="form-label">Address</label><input class="form-input" value="655 Muralla St, Intramuros, Manila"></div>
+    <div class="form-group"><label class="form-label">Contact Person</label><input class="form-input" value="Dr. Maria Santos"></div>
+    <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" value="msantos@mapua.edu.ph"></div>
+    <div class="form-group"><label class="form-label">Phone Number</label><input class="form-input" value="(02) 8247-5000"></div>
+    <div class="form-group"><label class="form-label">Tax ID (TIN)</label><input class="form-input" value="123-456-789-000"></div>
+    <button class="btn-pill btn-pill-green" type="button" onclick="alert('Profile updated (mock)')">Save Changes</button>
+  </form>
+
+  <div style="margin-top: 24px; text-align: right;">
+    <a href="dashboard.html" class="btn-pill btn-pill-white">← Back to Dashboard</a>
+  </div>
+</div>
+
+<footer class="site-footer"><!-- same --></footer>
+</body>
+</html>

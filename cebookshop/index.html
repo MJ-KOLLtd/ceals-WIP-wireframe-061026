@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C&E Bookshop — Shop Print Books — C&E ALS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .nav-item.login-dropdown-item { position: relative; }
+  .nav-item.login-dropdown-item .dropdown { min-width: 190px; left: auto; right: 0; }
+  .nav-link.login-link { background: var(--green); color: white !important; border-radius: 40px; padding: 6px 20px; }
+  @media (max-width: 1100px) { .site-nav { flex-wrap: wrap; height: auto; padding: 12px 24px; } .nav-items { flex-wrap: wrap; justify-content: flex-end; margin-top: 8px; } }
+</style>
+</head>
+<body>
+<div class="utility-bar"><span>Trusted by 1,200+ Philippine Institutions</span><span>MATATAG-aligned partner</span></div>
+
+<nav class="site-nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></a>
+  <div class="nav-items">
+    <div class="nav-item"><a href="../cepublishing/index.html" class="nav-link">Books &amp; References<span class="nav-chevron"></span></a><div class="dropdown"><a href="../cepublishing/index.html">C&amp;E Publishing</a><a href="index.html">C&amp;E Bookshop</a></div></div>
+    <div class="nav-item"><a href="../ce-logic/index.html" class="nav-link">Ed Tech Solutions<span class="nav-chevron"></span></a><div class="dropdown"><a href="../ce-logic/index.html">CE-Logic</a><a href="../ce-logic-digitalshop/index.html">Digital Shop</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Our Ecosystem<span class="nav-chevron"></span></a><div class="dropdown"><a href="../ecosystem/index.html">What is C&amp;E ALS Ecosystem</a><a href="../myaccess-login/index.html">Customer Success Program</a><a href="../contact-us/index.html">Request Consultancy</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Resources<span class="nav-chevron"></span></a><div class="dropdown"><a href="../insights/index.html">Insights</a><a href="../case-studies/index.html">Case Studies</a><a href="../whitepaper/index.html">Whitepaper</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">About Us<span class="nav-chevron"></span></a><div class="dropdown"><a href="../companies/index.html">C&amp;E Group of Companies</a><a href="../our-history/index.html">Our History</a><a href="../companies/index.html#visionaries">Our Visionaries</a></div></div>
+    <div class="nav-item"><a href="../myaccess-login/index.html" class="nav-link">My Access</a></div>
+    <!-- "C&E ALS Shop" dropdown is intentionally removed here -->
+    <div class="nav-item login-dropdown-item"><a href="#" class="nav-link login-link">Login <span class="nav-chevron"></span></a><div class="dropdown"><a href="../myaccess-login/index.html">🔐 Login as Institution</a><a href="login.html">👤 Login as Individual</a><div class="sep"></div><a href="../contact-us/index.html">❓ Need help?</a></div></div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section style="padding:40px 0 0;background:#fff">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Home</a><span class="breadcrumb-sep">›</span><span>C&amp;E Bookshop</span><span class="breadcrumb-sep">›</span><span style="color:var(--red)">Print Books</span></div>
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;padding:28px 0 32px;border-bottom:1px solid var(--line)">
+      <div>
+        <div style="font-size:11px;color:var(--muted);letter-spacing:1.5px;margin-bottom:8px">OFFICIAL STORE</div>
+        <h1 style="font-family:'Playfair Display',serif;font-size:44px;font-weight:700;letter-spacing:-.5px;margin-bottom:12px">Shop <em style="color:var(--red)">Print Books</em></h1>
+        <p style="font-size:14px;color:var(--muted);line-height:1.65;max-width:480px;margin-bottom:20px">MATATAG curriculum, nursing references, college textbooks – delivered nationwide.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="#" class="btn-pill btn-pill-green">Browse All Titles</a>
+          <a href="../contact-us/index.html" class="btn-pill btn-pill-white">Request Desk Copy</a>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap">
+        <div style="background:#fff;border:1px solid var(--line);padding:14px 20px;border-radius:10px;text-align:center"><div style="font-size:20px;">🛒</div><div>Lazada Store</div></div>
+        <div style="background:#fff;border:1px solid var(--line);padding:14px 20px;border-radius:10px;text-align:center"><div style="font-size:20px;">🛍️</div><div>Shopee Store</div></div>
+        <div style="background:#fff;border:1px solid var(--line);padding:14px 20px;border-radius:10px;text-align:center"><div style="font-size:20px;">🏬</div><div>Visit Store</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Product grid (same as before) -->
+<section style="padding:36px 0 64px;background:var(--gray)">
+  <div class="container">
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px">
+      <button class="toggle-pill active">All</button>
+      <button class="toggle-pill">MATATAG Curriculum</button>
+      <button class="toggle-pill">Medicine & Nursing</button>
+      <button class="toggle-pill">Higher Education</button>
+      <button class="toggle-pill">Engineering</button>
+      <button class="toggle-pill">Law & CPA Review</button>
+    </div>
+    <div class="product-grid">
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#fee2e2,#fca5a5)">📕</div><div class="product-info"><div class="product-title">Fundamentals of Nursing (2026 Ed.)</div><div class="product-meta">Medicine, Nursing & Allied Health</div><div class="product-price">₱695</div></div></div>
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#dbeafe,#93c5fd)">📘</div><div class="product-info"><div class="product-title">Contemporary Math for SHS</div><div class="product-meta">MATATAG / Senior High School</div><div class="product-price">₱380</div></div></div>
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#dcfce7,#86efac)">📗</div><div class="product-info"><div class="product-title">Philippine Business Law & Taxation</div><div class="product-meta">Higher Education / CPA Review</div><div class="product-price">₱580</div></div></div>
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#fef9c3,#fde047)">📙</div><div class="product-info"><div class="product-title">Readings in Philippine History</div><div class="product-meta">MATATAG / SHS</div><div class="product-price">₱295</div></div></div>
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#f3e8ff,#c084fc)">📓</div><div class="product-info"><div class="product-title">Medical-Surgical Nursing Vol. I</div><div class="product-meta">Medicine, Nursing & Allied Health</div><div class="product-price">₱850</div></div></div>
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#fff7ed,#fdba74)">📒</div><div class="product-info"><div class="product-title">Engineering Economics (Tagalog Ed.)</div><div class="product-meta">Engineering / Board Exam Review</div><div class="product-price">₱420</div></div></div>
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#f0fdf4,#4ade80)">📔</div><div class="product-info"><div class="product-title">Practical Research 1 (SHS)</div><div class="product-meta">MATATAG Curriculum</div><div class="product-price">₱245</div></div></div>
+      <div class="product-card"><div class="product-img" style="background:linear-gradient(135deg,#fff1f2,#fb7185)">📃</div><div class="product-info"><div class="product-title">Anatomy & Physiology for Health Professionals</div><div class="product-meta">Medicine, Nursing & Allied Health</div><div class="product-price">₱720</div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:32px"><a href="#" class="btn-pill btn-pill-green">Load More Titles</a></div>
+  </div>
+</section>
+
+<section class="stats-band"><span>SUPPORTING PHILIPPINE EDUCATION SINCE 1993</span><div class="stats-row"><div class="stat-item"><div class="stat-num">1,200+</div><div class="stat-lbl">Partner Institutions</div></div><div class="stat-item"><div class="stat-num">2.4M</div><div class="stat-lbl">Learners Reached</div></div><div class="stat-item"><div class="stat-num">86%</div><div class="stat-lbl">Partner Retention</div></div><div class="stat-item"><div class="stat-num">120+</div><div class="stat-lbl">HEI Partners</div></div></div></section>
+
+<footer class="site-footer"><!-- same footer as main site --></footer>
+</body>
+</html>

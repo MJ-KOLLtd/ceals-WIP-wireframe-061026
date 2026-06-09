@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verify Student Status — CE‑Logic Digital Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .verify-container { max-width: 600px; margin: 60px auto; padding: 24px; }
+  .verify-card { background: #fff; border-radius: var(--radius-lg); padding: 40px; text-align: center; border: 1px solid var(--line); }
+  .school-badge { font-size: 64px; margin-bottom: 16px; }
+  .benefits { text-align: left; margin: 24px 0; background: var(--green-pale); padding: 20px; border-radius: var(--radius-md); }
+  .benefits li { margin-bottom: 8px; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="utility-bar"><span>Trusted by 1,200+ Philippine Institutions</span><span>MATATAG-aligned partner</span></div>
+
+<nav class="site-nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></a>
+  <div class="nav-items"><!-- same as main site, but keep minimal --></div>
+</nav>
+
+<div class="verify-container">
+  <div class="verify-card">
+    <div class="school-badge">🎓</div>
+    <h1 style="font-family:'Playfair Display',serif; font-size: 36px;">Verify Student Status</h1>
+    <p style="color: var(--muted); margin-top: 8px;">Unlock exclusive student discounts on all subscriptions.</p>
+
+    <div class="benefits">
+      <strong>✨ Student benefits include:</strong>
+      <ul style="margin-top: 12px;">
+        <li>✓ Up to 40% off Canvas LMS, Perlego, Grammarly, and more</li>
+        <li>✓ Free access to premium study tools (limited time)</li>
+        <li>✓ Exclusive webinars and career resources</li>
+      </ul>
+    </div>
+
+    <form id="verifyForm">
+      <div class="form-group">
+        <label class="form-label">Your .edu email address</label>
+        <input type="email" class="form-input" id="studentEmail" placeholder="yourname@university.edu.ph" required>
+        <div style="font-size: 12px; color: var(--muted); margin-top: 4px;">Only academic email addresses accepted.</div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Student ID Number (optional)</label>
+        <input type="text" class="form-input" placeholder="e.g., 2025-12345">
+      </div>
+      <button type="submit" class="btn-pill btn-pill-green" style="width:100%;">Verify & Unlock Discounts →</button>
+    </form>
+
+    <p style="margin-top: 24px; font-size: 13px;">Already verified? <a href="index.html">Browse subscriptions →</a></p>
+    <p style="margin-top: 16px; font-size: 12px; color: var(--muted);">We'll send a confirmation code to your email. Student verification is valid for 12 months.</p>
+  </div>
+</div>
+
+<footer class="site-footer"><!-- same as main --></footer>
+
+<script>
+  document.getElementById('verifyForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const email = document.getElementById('studentEmail').value;
+    if (email.includes('.edu') || (email.includes('@') && (email.endsWith('.ph') || email.includes('edu')))) {
+      // Store verification flag
+      sessionStorage.setItem('ceals_student_verified', 'true');
+      sessionStorage.setItem('ceals_student_email', email);
+      alert('Student status verified! You can now see student prices.');
+      window.location.href = 'index.html';
+    } else {
+      alert('Please use a valid .edu email address to verify student status.');
+    }
+  });
+</script>
+</body>
+</html>

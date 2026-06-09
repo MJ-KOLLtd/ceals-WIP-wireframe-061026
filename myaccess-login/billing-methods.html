@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billing Methods — My Access — C&E ALS</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .billing-card { border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; }
+</style>
+</head>
+<body>
+<div class="utility-bar">...</div>
+<nav class="site-nav"><!-- same --></nav>
+
+<div style="max-width: 800px; margin: 40px auto; padding: 24px;">
+  <div class="breadcrumb"><a href="dashboard.html">Dashboard</a><span class="breadcrumb-sep">›</span><span style="color:var(--green)">Billing Methods</span></div>
+  <h1>Payment Methods</h1>
+  
+  <div class="billing-card">
+    <div><strong>💳 Credit Card</strong><br>VISA ending in 4242<br>Expires 12/2028</div>
+    <div><span class="status-badge status-active">Default</span> <a href="#" style="margin-left: 12px;">Edit</a> <a href="#" style="margin-left: 12px; color: var(--red);">Remove</a></div>
+  </div>
+  <div class="billing-card">
+    <div><strong>🏦 Bank Transfer</strong><br>BPI Account #1234-5678-90<br>Account Name: Mapúa University</div>
+    <div><a href="#">Set as Default</a> <a href="#" style="margin-left: 12px;">Edit</a></div>
+  </div>
+  
+  <div style="margin: 24px 0;">
+    <button class="btn-pill btn-pill-green" onclick="alert('Add payment method form would open')">+ Add New Payment Method</button>
+  </div>
+  
+  <div class="card">
+    <h3>Auto-pay Settings</h3>
+    <label style="display: flex; align-items: center; gap: 12px;"><input type="checkbox" checked> Enable automatic payments for recurring subscriptions</label>
+    <p class="text-muted" style="font-size: 12px; margin-top: 12px;">Your default payment method will be charged 7 days before each renewal date.</p>
+  </div>
+  
+  <a href="dashboard.html" class="btn-pill btn-pill-white" style="margin-top: 24px;">← Back</a>
+</div>
+<footer class="site-footer"><!-- same --></footer>
+</body>
+</html>

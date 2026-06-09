@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Management — My Access — C&E ALS</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="utility-bar">...</div>
+<nav class="site-nav"><!-- same --></nav>
+<div style="max-width: 1000px; margin: 40px auto; padding: 24px;">
+  <div class="breadcrumb"><a href="dashboard.html">Dashboard</a><span class="breadcrumb-sep">›</span><span style="color:var(--green)">User Management</span></div>
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+    <h1>Your Team Members</h1>
+    <button class="btn-pill btn-pill-green" onclick="alert('Invite user form would open')">+ Invite User</button>
+  </div>
+  <table class="payment-table" style="width:100%; margin-top: 20px;">
+    <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Actions</th></tr></thead>
+    <tbody>
+      <tr><td>Dr. Maria Santos</td><td>msantos@mapua.edu.ph</td><td>Admin</td><td><span class="status-badge status-active">Active</span></td><td><a href="#">Edit</a> | <a href="#">Disable</a></td></tr>
+      <tr><td>Prof. John Reyes</td><td>jreyes@mapua.edu.ph</td><td>Faculty</td><td><span class="status-badge status-active">Active</span></td><td><a href="#">Edit</a></td></tr>
+      <tr><td>Anna Cruz</td><td>acruz@mapua.edu.ph</td><td>Librarian</td><td><span class="status-badge status-pending">Invite Sent</span></td><td><a href="#">Resend</a></td></tr>
+    </tbody>
+  </table>
+  <a href="dashboard.html" class="btn-pill btn-pill-white" style="margin-top: 24px; display: inline-block;">← Back to Dashboard</a>
+</div>
+<footer class="site-footer"><!-- same --></footer>
+</body>
+</html>

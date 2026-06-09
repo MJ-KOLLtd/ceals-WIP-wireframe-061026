@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — CE‑Logic Digital Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .login-container { max-width: 480px; margin: 60px auto; padding: 24px; }
+  .login-card { background: #fff; border-radius: var(--radius-lg); padding: 40px 36px; box-shadow: 0 12px 40px rgba(0,0,0,0.08); border: 1px solid var(--line); }
+  .demo-hint { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
+  .switch-link { text-align: center; margin-top: 20px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="utility-bar"><span>Trusted by 1,200+ Philippine Institutions</span><span>MATATAG-aligned partner</span></div>
+
+<nav class="site-nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></a>
+  <div class="nav-items"><!-- same as main site --></div>
+</nav>
+
+<div class="login-container">
+  <div class="login-card">
+    <div style="text-align:center; margin-bottom: 24px;">
+      <img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 48px; margin:0 auto 8px;">
+      <div style="font-family:'Playfair Display',serif; font-style:italic; font-size:16px; color:var(--blue);">CE‑Logic Digital Shop</div>
+      <p style="font-size:13px; color:var(--muted); margin-top:6px;">Individual login to view subscription prices</p>
+    </div>
+    <h2 style="font-size:22px; font-weight:700; margin-bottom:8px;">Welcome back</h2>
+    <p style="color:var(--muted); margin-bottom:24px;">Sign in to see exclusive student discounts and subscribe.</p>
+    <form id="loginForm">
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <input type="email" class="form-input" id="loginEmail" placeholder="maria@email.com" required value="student@university.edu.ph">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-input" placeholder="••••••••" required value="demo123">
+        <div class="demo-hint">Demo: any email/password works</div>
+      </div>
+      <button type="submit" class="btn-pill btn-pill-green" style="width:100%; justify-content:center;">Sign In & Unlock Prices</button>
+    </form>
+    <div class="switch-link">
+      <a href="../myaccess-login/index.html">Login as Institution →</a>
+    </div>
+    <div style="margin-top: 20px; text-align:center;">
+      <a href="verify.html" style="font-size:12px;">Verify student status</a> &nbsp;|&nbsp;
+      <a href="#" style="font-size:12px;">Forgot password?</a>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer"><!-- same as main --></footer>
+
+<script>
+  document.getElementById('loginForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const email = document.getElementById('loginEmail').value;
+    sessionStorage.setItem('ceals_digital_shop_logged_in', 'true');
+    sessionStorage.setItem('ceals_digital_user_email', email);
+    
+    // Redirect back to Digital Shop
+    window.location.href = 'index.html';
+  });
+</script>
+</body>
+</html>

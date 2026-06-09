@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Access — Institutional Portal — C&E ALS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  @media (max-width: 1100px) {
+    .site-nav { flex-wrap: wrap; height: auto; padding: 12px 24px; }
+    .nav-items { flex-wrap: wrap; justify-content: flex-end; margin-top: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="utility-bar"><span>Trusted by 1,200+ Philippine Institutions</span><span>MATATAG-aligned partner</span></div>
+
+<nav class="site-nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></a>
+  <div class="nav-items">
+    <div class="nav-item"><a href="../cepublishing/index.html" class="nav-link">Books &amp; References<span class="nav-chevron"></span></a><div class="dropdown"><a href="../cepublishing/index.html">C&amp;E Publishing</a></div></div>
+    <div class="nav-item"><a href="../ce-logic/index.html" class="nav-link">Ed Tech Solutions<span class="nav-chevron"></span></a><div class="dropdown"><a href="../ce-logic/index.html">CE-Logic</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Our Ecosystem<span class="nav-chevron"></span></a><div class="dropdown"><a href="../ecosystem/index.html">What is C&amp;E ALS Ecosystem</a><a href="../customer-success-program/index.html">Customer Success Program</a><a href="../contact-us/index.html">Request Consultancy</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">Resources<span class="nav-chevron"></span></a><div class="dropdown"><a href="../insights/index.html">Insights</a><a href="../case-studies/index.html">Case Studies</a><a href="../whitepaper/index.html">Whitepaper</a><a href="../podcast.html">🎙️ Podcast</a></div></div>
+    <div class="nav-item"><a href="#" class="nav-link">About Us<span class="nav-chevron"></span></a><div class="dropdown"><a href="../companies/index.html">C&amp;E Group of Companies</a><a href="../our-history/index.html">Our History</a><a href="../companies/index.html#visionaries">Our Visionaries</a></div></div>
+    <div class="nav-item"><a href="index.html" class="nav-link active">My Access</a></div>
+  </div>
+</nav>
+
+<div class="login-wrap">
+  <div style="width:100%;max-width:460px">
+    <div style="text-align:center;margin-bottom:32px">
+      <img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 48px; margin:0 auto 8px">
+      <div style="font-family:'Playfair Display',serif;font-style:italic;font-size:16px;color:var(--green)">My Access</div>
+      <p style="font-size:13px;color:var(--muted);margin-top:6px">Institutional portal for subscriptions, payments &amp; resource access</p>
+    </div>
+
+    <div class="login-card">
+      <h2 style="font-size:22px;font-weight:700;margin-bottom:6px">Welcome back</h2>
+      <p style="font-size:13.5px;color:var(--muted);margin-bottom:24px">Sign in to your institution's portal to manage subscriptions, users, and access.</p>
+      
+      <form id="loginForm">
+        <div class="form-group">
+          <label class="form-label">Institutional Email</label>
+          <input type="email" class="form-input" placeholder="admin@yourschool.edu.ph" required value="admin@mapua.edu.ph">
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-input" placeholder="••••••••••" required value="demo123">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Your Role (for demo)</label>
+          <select id="roleSelect" class="form-select">
+            <option value="finance">Finance / Billing Admin (see prices)</option>
+            <option value="admin-billing">Admin-Billing (see prices)</option>
+            <option value="admin">Institutional Admin (no prices)</option>
+            <option value="faculty">Faculty (no prices)</option>
+            <option value="it">IT / Tech Support (no prices)</option>
+            <option value="dean">Dean / Academic Head (no prices)</option>
+          </select>
+          <div style="font-size: 11px; color: var(--muted); margin-top: 4px;">Select role to control price visibility in the portal.</div>
+        </div>
+        
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+          <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer">
+            <input type="checkbox" style="accent-color:var(--green)"> Remember me
+          </label>
+          <a href="#" style="font-size:13px;color:var(--green)">Forgot password?</a>
+        </div>
+        
+        <button type="submit" class="btn-pill btn-pill-green" style="width:100%;justify-content:center;padding:13px 0;font-size:14px;border-radius:8px">Sign In</button>
+      </form>
+      
+      <div style="margin:20px 0;display:flex;align-items:center;gap:12px">
+        <div style="flex:1;height:1px;background:var(--line)"></div>
+        <span style="font-size:12px;color:var(--muted)">or</span>
+        <div style="flex:1;height:1px;background:var(--line)"></div>
+      </div>
+      
+      <a href="../contact-us/index.html" class="btn-pill btn-pill-white" style="width:100%;justify-content:center;padding:12px 0;font-size:13px">Request New Institution Access</a>
+      
+      <div style="text-align:center;margin-top:20px;font-size:12.5px;color:var(--muted)">
+        Need help? <a href="../contact-us/index.html" style="color:var(--green);font-weight:600">Contact Support</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:18px;font-size:12px;color:var(--muted)">
+      <a href="../index.html" style="color:var(--muted)">← Back to ceals.ph</a>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer"><!-- same footer as before --></footer>
+
+<script>
+  document.getElementById('loginForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const selectedRole = document.getElementById('roleSelect').value;
+    sessionStorage.setItem('ceals_logged_in', 'true');
+    sessionStorage.setItem('ceals_user_type', 'institution');
+    sessionStorage.setItem('ceals_user_role', selectedRole);
+    window.location.href = 'dashboard.html';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Folder Structure — C&E ALS Website</title>
+<style>
+  body {
+    font-family: 'Courier New', monospace;
+    background: #1e1e1e;
+    color: #d4d4d4;
+    padding: 40px;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #252526;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+  h1 {
+    color: #4ec9b0;
+    font-family: system-ui, sans-serif;
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+  .folder-tree {
+    font-size: 14px;
+    white-space: pre;
+    line-height: 1.8;
+    overflow-x: auto;
+  }
+  .note {
+    margin-top: 24px;
+    padding: 12px 16px;
+    background: #2d2d2d;
+    border-left: 3px solid #4ec9b0;
+    font-size: 13px;
+    font-family: system-ui, sans-serif;
+  }
+  .highlight {
+    color: #ce9178;
+    font-weight: bold;
+  }
+  .new {
+    color: #4ec9b0;
+    background: #2a4d3e;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    margin-left: 8px;
+    font-weight: normal;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>📁 C&E ALS Website — Folder Structure</h1>
+  <div class="folder-tree">
+ceals-website/
+├── index.html
+├── style.css
+├── assets/
+│   └── logo.svg
+├── cepublishing/
+│   └── index.html
+├── ce-logic/
+│   └── index.html
+├── ce-logic-digitalshop/
+│   └── index.html
+├── cebookshop/
+│   ├── index.html
+│   └── account.html          <span class="new">[NEW] Individual Dashboard</span>
+├── companies/
+│   └── index.html
+├── our-history/
+│   └── index.html
+├── ecosystem/
+│   └── index.html
+├── insights/
+│   └── index.html
+├── case-studies/
+│   └── index.html
+├── whitepaper/
+│   └── index.html
+├── contact-us/
+│   └── index.html
+└── myaccess-login/
+    └── index.html
+  </div>
+  <div class="note">
+    📌 <strong>Notes:</strong><br>
+    • <span class="highlight">account.html</span> — Individual reader dashboard (order history, digital library)<br>
+    • <span class="highlight">myaccess-login/index.html</span> — Institutional login portal<br>
+    • All other folders contain their respective page (index.html)
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE‑Logic Digital Shop — Subscriptions for Students & Institutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .subscription-card { transition: all 0.2s ease; border-top: 3px solid var(--blue); }
+  .subscription-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px -8px rgba(0,0,0,0.12); }
+  .price-badge { font-size: 28px; font-weight: 700; color: var(--green); margin: 12px 0 8px; }
+  .price-badge small { font-size: 13px; font-weight: 400; color: var(--muted); }
+  .student-badge { background: #ffeb3b; color: #2c3e2b; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 30px; display: inline-block; margin-bottom: 12px; }
+  .feature-list { list-style: none; margin: 16px 0; }
+  .feature-list li { padding: 6px 0; font-size: 13px; border-bottom: 1px solid var(--line); }
+  .feature-list li:before { content: "✓"; color: var(--green); font-weight: bold; margin-right: 8px; }
+  .login-overlay { text-align: center; padding: 60px 20px; background: #f9f9f9; border-radius: var(--radius-lg); margin: 40px 0; }
+  @media (max-width: 1100px) { .subscription-grid { grid-template-columns: 1fr !important; } }
+  @media (max-width: 1100px) {
+    .site-nav { flex-wrap: wrap; height: auto; padding: 12px 24px; }
+    .nav-items { flex-wrap: wrap; justify-content: flex-end; margin-top: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="utility-bar"><span>Trusted by 1,200+ Philippine Institutions</span><span>MATATAG-aligned partner</span></div>
+
+<nav class="site-nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></a>
+  <div class="nav-items">
+    <!-- Books & References: only C&E Publishing -->
+    <div class="nav-item">
+      <a href="../cepublishing/index.html" class="nav-link">Books &amp; References<span class="nav-chevron"></span></a>
+      <div class="dropdown">
+        <a href="../cepublishing/index.html">C&amp;E Publishing</a>
+      </div>
+    </div>
+    <!-- Ed Tech Solutions: only CE-Logic -->
+    <div class="nav-item">
+      <a href="../ce-logic/index.html" class="nav-link">Ed Tech Solutions<span class="nav-chevron"></span></a>
+      <div class="dropdown">
+        <a href="../ce-logic/index.html">CE-Logic</a>
+      </div>
+    </div>
+    <!-- Our Ecosystem -->
+    <div class="nav-item">
+      <a href="#" class="nav-link">Our Ecosystem<span class="nav-chevron"></span></a>
+      <div class="dropdown">
+        <a href="../ecosystem/index.html">What is C&amp;E ALS Ecosystem</a>
+        <a href="../customer-success-program/index.html">Customer Success Program</a>
+        <a href="../contact-us/index.html">Request Consultancy</a>
+      </div>
+    </div>
+    <!-- Resources: Podcast with correct relative path -->
+    <div class="nav-item">
+      <a href="#" class="nav-link">Resources<span class="nav-chevron"></span></a>
+      <div class="dropdown">
+        <a href="../insights/index.html">Insights</a>
+        <a href="../case-studies/index.html">Case Studies</a>
+        <a href="../whitepaper/index.html">Whitepaper</a>
+        <a href="../podcast.html"><strong>🎙️ Podcast</strong></a>
+      </div>
+    </div>
+    <!-- About Us -->
+    <div class="nav-item">
+      <a href="#" class="nav-link">About Us<span class="nav-chevron"></span></a>
+      <div class="dropdown">
+        <a href="../companies/index.html">C&amp;E Group of Companies</a>
+        <a href="../our-history/index.html">Our History</a>
+        <a href="../companies/index.html#visionaries">Our Visionaries</a>
+      </div>
+    </div>
+    <!-- My Access -->
+    <div class="nav-item">
+      <a href="../myaccess-login/index.html" class="nav-link">My Access</a>
+    </div>
+    <!-- Login dropdown REMOVED -->
+  </div>
+</nav>
+
+<!-- Hero Section (unchanged) -->
+<section style="padding:40px 0 0;background:#fff">
+  <div class="container">
+    <div class="breadcrumb"><a href="../index.html">Home</a><span class="breadcrumb-sep">›</span><span>CE‑Logic Digital Shop</span><span class="breadcrumb-sep">›</span><span style="color:var(--blue)">Subscriptions</span></div>
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;padding:28px 0 32px;border-bottom:1px solid var(--line)">
+      <div>
+        <div style="font-size:11px;color:var(--muted);letter-spacing:1.5px;margin-bottom:8px">🔓 ALL‑IN‑ONE LEARNING SUBSCRIPTION MARKETPLACE</div>
+        <h1 style="font-family:'Playfair Display',serif;font-size:44px;font-weight:700;letter-spacing:-.5px;margin-bottom:12px">Subscribe to <em style="color:var(--blue)">world‑class</em><br>digital learning tools</h1>
+        <p style="font-size:14px;color:var(--muted);line-height:1.65;max-width:480px;margin-bottom:20px">Get student‑exclusive discounts on Canvas LMS, Perlego, VitalSource, AI study tools, and research databases — all in one place.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="#subscriptions" class="btn-pill btn-pill-green">View Subscriptions</a>
+          <a href="../contact-us/index.html" class="btn-pill btn-pill-white">Institutional Quote</a>
+        </div>
+      </div>
+      <div style="background:linear-gradient(135deg,var(--blue),#0066a0);color:#fff;border-radius:var(--radius-lg);padding:24px 28px">
+        <div style="font-size:13px;font-weight:600;margin-bottom:6px">🎓 Student Exclusive Offers</div>
+        <div style="font-family:'Playfair Display',serif;font-size:22px;margin-bottom:8px;font-style:italic">Save up to 40%</div>
+        <p style="font-size:13px;opacity:.9;margin-bottom:14px">Verify your .edu email to unlock student pricing on all subscriptions.</p>
+        <a href="verify.html" style="background:#fff;color:var(--blue);padding:8px 20px;border-radius:6px;font-weight:700;font-size:13px;display:inline-block">Verify Student Status →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="subscriptions" style="padding:40px 0 64px;background:var(--gray)">
+  <div class="container">
+    <h2 style="font-family:'Playfair Display',serif;font-size:32px;margin-bottom:8px;text-align:center">Choose your subscription</h2>
+    <p style="text-align:center;color:var(--muted);margin-bottom:36px">Flexible monthly or annual plans — cancel anytime.</p>
+
+    <div id="subscriptionGrid" class="subscription-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px"></div>
+
+    <div id="loginPrompt" class="login-overlay" style="display: none;">
+      <div style="font-size: 48px; margin-bottom: 16px;">🔒</div>
+      <h3>Login to view prices & subscribe</h3>
+      <p>Create a free account or sign in to see student discounts and subscription plans.</p>
+      <a href="login.html" class="btn-pill btn-pill-green" style="margin-top: 16px;">Login as Individual</a>
+      <a href="../myaccess-login/index.html" class="btn-pill btn-pill-white" style="margin-top: 12px;">Login as Institution</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><div class="footer-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></div><div class="footer-tag">Adapting Today, <em>Shaping Tomorrow.</em></div><p class="footer-address">End-to-end educational partnership for Philippine institutions and learners.<br>839 South Triangle, Quezon City.<br>www.ceals.ph</p></div>
+    <div class="footer-col"><h6>SOLUTIONS</h6><ul><li><a href="../ce-logic/index.html">CE-Logic</a></li><li><a href="../cepublishing/index.html">C&amp;E Publishing</a></li><li><a href="../ce-logic/index.html#kite">KITE Academy</a></li></ul></div>
+    <div class="footer-col"><h6>SHOP</h6><ul><li><a href="https://cebookshop.com" target="_blank">cebookshop.com</a></li><li><a href="index.html">Digital Shop</a></li><li><a href="https://www.lazada.com.ph/shop/ce-bookshop">Lazada Store</a></li><li><a href="https://shopee.ph/cebookshop">Shopee Store</a></li></ul></div>
+    <div class="footer-col"><h6>PROGRAMS</h6><ul><li><a href="../contact-us/index.html">AAP</a></li><li><a href="../contact-us/index.html">Consultation</a></li><li><a href="../contact-us/index.html">System Assessment</a></li><li><a href="../contact-us/index.html">Schedule Meeting</a></li></ul></div>
+    <div class="footer-col"><h6>COMPANY</h6><ul><li><a href="../companies/index.html">About</a></li><li><a href="../our-history/index.html">Our History</a></li><li><a href="../companies/index.html#visionaries">Our Visionaries</a></li><li><a href="../contact-us/index.html">Contact</a></li><li><a href="../myaccess-login/index.html">Log In</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 C&amp;E Adaptive Learning Solutions. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Cookies</a></div></div>
+</footer>
+
+<script>
+  const products = [
+    { name: "Canvas LMS", tag: "⭐ World's #1 LMS", description: "by Instructure", priceStudent: "₱450/year", priceInstitutional: "₱450,000/year (500 users)", features: ["Full access to Canvas cloud LMS", "Unlimited courses & enrollments", "Mobile app + gradebook integration", "24/7 support & training materials"], cta: "Subscribe →", studentBadge: true },
+    { name: "Perlego", tag: "📚 1M+ academic eBooks", description: "Online library subscription", priceStudent: "₱249/month", priceAnnual: "Annual: ₱2,490", features: ["Access 1M+ textbooks", "Highlight, annotate, cite", "Offline reading", "New titles weekly"], cta: "Try free →", studentBadge: true },
+    { name: "VitalSource Bridge", tag: "📖 7M+ units sold", description: "eBook platform", priceStudent: "₱1,250/year", features: ["Cengage, McGraw‑Hill, Elsevier", "Offline reader", "Interactive tools", "Institution discounts"], cta: "Subscribe →" },
+    { name: "Meritus AI", tag: "🤖 AI‑powered learning", description: "Personalized tutor", priceStudent: "₱150/month", priceAnnual: "Student: ₱1,200/year", features: ["AI tutor for STEM/Nursing", "Adaptive quizzes", "24/7 homework help"], cta: "Start free trial →", studentBadge: true },
+    { name: "Carolina Science Online", tag: "🧪 Virtual labs", description: "Science simulations", priceStudent: "₱3,500/year", features: ["200+ sims", "Lab reports", "K‑12 & college aligned", "Faculty dashboard"], cta: "Request demo →" },
+    { name: "Philippine e‑Journals", tag: "🇵🇭 Local research", description: "Scholarly content", priceStudent: "₱950/year", features: ["300+ local journals", "Full‑text access", "Affordable institutional", "Promotes Filipino scholarship"], cta: "Subscribe →" },
+    { name: "Lecturio", tag: "🩺 Medical & nursing", description: "Video lectures + Qbank", priceStudent: "₱2,490/year", features: ["4,500+ videos", "Spaced repetition", "USMLE/NCLEX style", "Offline access"], cta: "Subscribe →", studentBadge: true },
+    { name: "Grammarly Premium", tag: "✍️ AI writing", description: "Student plan", priceStudent: "₱395/month", priceAnnual: "Annual: ₱2,990", features: ["Grammar & tone", "Plagiarism checker", "Citation generator", "Works across apps"], cta: "Get discount →", studentBadge: true },
+    { name: "Print + Digital Bundle", tag: "🎁 BEST VALUE", description: "Textbook + e‑book + platform", priceStudent: "₱1,500/sem", features: ["Physical + VitalSource e‑book", "3‑month access to Meritus AI", "Save 25%", "Nursing/Engineering/Business"], cta: "Shop bundles →", bundle: true }
+  ];
+
+  function renderProducts(showPrices) {
+    const container = document.getElementById('subscriptionGrid');
+    if (!container) return;
+    container.innerHTML = '';
+    products.forEach(p => {
+      const card = document.createElement('div');
+      card.className = 'card subscription-card';
+      card.style.padding = '24px';
+      let badgeHtml = p.studentBadge ? `<div class="student-badge">${p.tag}</div>` : (p.tag ? `<div class="student-badge">${p.tag}</div>` : '');
+      let priceHtml = '';
+      if (showPrices) {
+        priceHtml = `<div class="price-badge">${p.priceStudent}<small>${p.priceStudent.includes('/year') ? '/year' : (p.priceStudent.includes('/month') ? '/month' : '')}</small></div>`;
+        if (p.priceAnnual) priceHtml += `<div style="font-size:13px;color:var(--sub);margin-top:4px">${p.priceAnnual}</div>`;
+        if (p.priceInstitutional) priceHtml += `<div style="font-size:13px;color:var(--sub);margin-top:4px">${p.priceInstitutional}</div>`;
+      } else {
+        priceHtml = `<div style="margin: 20px 0; text-align: center; color: var(--muted);"><span style="background: #eee; padding: 8px 16px; border-radius: 30px;">🔒 Login to view price</span></div>`;
+      }
+      let featuresHtml = '<ul class="feature-list">' + p.features.map(f => `<li>${f}</li>`).join('') + '</ul>';
+      let ctaHtml = showPrices ? `<a href="../contact-us/index.html" class="btn-pill btn-pill-green" style="width:100%;text-align:center;justify-content:center">${p.cta}</a>` : `<button class="btn-pill btn-pill-white" style="width:100%;cursor:pointer;" onclick="location.href='login.html'">Login to Subscribe</button>`;
+      card.innerHTML = badgeHtml + `<h3 style="font-size:20px;margin:8px 0 4px">${p.name}</h3><div style="font-size:12px;color:var(--muted);margin-bottom:12px">${p.description}</div>` + priceHtml + featuresHtml + ctaHtml;
+      container.appendChild(card);
+    });
+  }
+
+  // Check for any login/verification flag that should reveal prices
+  const isLoggedIn = sessionStorage.getItem('ceals_logged_in') === 'true' || 
+                     sessionStorage.getItem('ceals_digital_shop_logged_in') === 'true' ||
+                     sessionStorage.getItem('ceals_student_verified') === 'true';
+  const loginPrompt = document.getElementById('loginPrompt');
+  if (!isLoggedIn) {
+    renderProducts(false);
+    if (loginPrompt) loginPrompt.style.display = 'block';
+  } else {
+    renderProducts(true);
+    if (loginPrompt) loginPrompt.style.display = 'none';
+  }
+</script>
+</body>
+</html>

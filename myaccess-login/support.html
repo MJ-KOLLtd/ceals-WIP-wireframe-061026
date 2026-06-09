@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Help & Support — My Access — C&E ALS</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .faq-item { border-bottom: 1px solid var(--line); padding: 16px 0; cursor: pointer; }
+  .faq-question { font-weight: 600; display: flex; justify-content: space-between; }
+  .faq-answer { display: none; margin-top: 8px; color: var(--sub); font-size: 13px; }
+  .faq-item.active .faq-answer { display: block; }
+</style>
+<script>
+  function toggleFAQ(element) {
+    element.classList.toggle('active');
+  }
+</script>
+</head>
+<body>
+<div class="utility-bar">...</div>
+<nav class="site-nav"><!-- same --></nav>
+
+<div style="max-width: 900px; margin: 40px auto; padding: 24px;">
+  <div class="breadcrumb"><a href="dashboard.html">Dashboard</a><span class="breadcrumb-sep">›</span><span style="color:var(--green)">Help & Support</span></div>
+  <h1>How can we help you?</h1>
+  
+  <div class="card" style="margin-bottom: 24px;">
+    <h3>📞 Contact Support</h3>
+    <p><strong>Email:</strong> support@ceals.ph</p>
+    <p><strong>Hotline:</strong> (02) 8532-1234</p>
+    <p><strong>Office Hours:</strong> Mon-Fri, 8:00 AM – 5:00 PM</p>
+    <a href="../contact-us/index.html" class="btn-pill btn-pill-green" style="margin-top: 12px;">Submit a Ticket →</a>
+  </div>
+  
+  <div class="card">
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <div class="faq-question">How do I add more users to my subscription? <span>▼</span></div>
+      <div class="faq-answer">Go to User Management → Invite User. Additional licenses will be prorated and added to your next invoice.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <div class="faq-question">Can I change my billing cycle from annual to quarterly? <span>▼</span></div>
+      <div class="faq-answer">Yes, please contact your account manager or submit a support ticket. Changes take effect at the next renewal.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <div class="faq-question">How do I access my invoices? <span>▼</span></div>
+      <div class="faq-answer">All invoices are available under the Payments section. You can download PDF versions from there.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <div class="faq-question">What is your refund policy? <span>▼</span></div>
+      <div class="faq-answer">We offer a 30-day money-back guarantee for new subscriptions. Please refer to your contract for details.</div>
+    </div>
+  </div>
+  
+  <a href="dashboard.html" class="btn-pill btn-pill-white" style="margin-top: 24px;">← Back to Dashboard</a>
+</div>
+<footer class="site-footer"><!-- same --></footer>
+</body>
+</html>

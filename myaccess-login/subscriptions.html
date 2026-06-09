@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Subscriptions — My Access — C&E ALS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .subs-container { max-width: 1280px; margin: 0 auto; padding: 40px 48px; }
+  .sub-card { border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px; margin-bottom: 20px; transition: 0.2s; cursor: pointer; }
+  .sub-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); transform: translateY(-2px); }
+  .progress-bar { background: var(--gray); border-radius: 20px; height: 6px; overflow: hidden; margin: 12px 0; }
+  .progress-fill { background: var(--green); height: 6px; }
+  .status-badge { display: inline-block; padding: 4px 12px; border-radius: 30px; font-size: 11px; font-weight: 600; }
+  .status-active { background: #e8f5e9; color: var(--green); }
+  .status-expiring { background: #ffebee; color: var(--red); }
+  @media (max-width: 1100px) { .subs-container { padding: 24px; } }
+  /* Navigation same as dashboard */
+  .nav-item.login-dropdown-item { position: relative; }
+  .nav-item.login-dropdown-item .dropdown { min-width: 190px; left: auto; right: 0; }
+  .nav-link.login-link { background: var(--green); color: white !important; border-radius: 40px; padding: 6px 20px; }
+  @media (max-width: 1100px) { .site-nav { flex-wrap: wrap; height: auto; padding: 12px 24px; } .nav-items { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<div class="utility-bar"><span>Trusted by 1,200+ Philippine Institutions</span><span>MATATAG-aligned partner</span></div>
+<nav class="site-nav">
+  <a href="../index.html" class="nav-logo"><img src="../assets/logo.svg" alt="C&E ALS Logo" style="height: 32px; width: auto;"></a>
+  <div class="nav-items"><!-- same as dashboard --></div>
+</nav>
+
+<div class="subs-container">
+  <div class="breadcrumb"><a href="dashboard.html">Dashboard</a><span class="breadcrumb-sep">›</span><span style="color:var(--green)">My Subscriptions</span></div>
+  <h1 style="font-family:'Playfair Display',serif; font-size: 32px;">Your Subscriptions</h1>
+  <div class="filter-bar" style="display: flex; gap: 12px; margin: 20px 0;">
+    <button class="toggle-pill active">All (8)</button>
+    <button class="toggle-pill">Active (6)</button>
+    <button class="toggle-pill">Expiring Soon (2)</button>
+  </div>
+  
+  <div class="sub-card" onclick="location.href='subscription-detail.html?id=canvas'">
+    <div style="display: flex; justify-content: space-between;"><strong>Canvas LMS (Enterprise)</strong><span class="status-badge status-active">Active</span></div>
+    <div>Users: 500 | Renewal: Dec 2026</div>
+    <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+    <div style="font-size: 12px;">₱450,000/year</div>
+  </div>
+  <div class="sub-card" onclick="location.href='subscription-detail.html?id=cyberpro'">
+    <div style="display: flex; justify-content: space-between;"><strong>CyberPro AI Suite</strong><span class="status-badge status-active">Active</span></div>
+    <div>Users: 250 | Renewal: Aug 2026</div>
+    <div class="progress-bar"><div class="progress-fill" style="width:40%"></div></div>
+    <div style="font-size: 12px;">₱187,500/year</div>
+  </div>
+  <div class="sub-card" onclick="location.href='subscription-detail.html?id=kite'">
+    <div style="display: flex; justify-content: space-between;"><strong>KITE Digital Library</strong><span class="status-badge status-expiring">Expires in 45 days</span></div>
+    <div>Renewal: Jul 2026</div>
+    <div class="progress-bar"><div class="progress-fill" style="width:85%; background:#ffa000"></div></div>
+    <div style="font-size: 12px;">₱210,000/year</div>
+  </div>
+  <div class="sub-card" onclick="location.href='subscription-detail.html?id=matatag'">
+    <div style="display: flex; justify-content: space-between;"><strong>MATATAG Textbooks</strong><span class="status-badge status-active">Active</span></div>
+    <div>Volume: 5,000 books | Renewal: Mar 2027</div>
+    <div class="progress-bar"><div class="progress-fill" style="width:20%"></div></div>
+    <div style="font-size: 12px;">₱890,000/year</div>
+  </div>
+  
+  <div style="margin-top: 24px; text-align: right;">
+    <a href="dashboard.html" class="btn-pill btn-pill-white">← Back to Dashboard</a>
+    <a href="../contact-us/index.html" class="btn-pill btn-pill-green" style="margin-left: 12px;">Request New Subscription</a>
+  </div>
+</div>
+
+<footer class="site-footer"><!-- same as dashboard --></footer>
+</body>
+</html>
